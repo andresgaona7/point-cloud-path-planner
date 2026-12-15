@@ -55,7 +55,7 @@ Around the slicer:
 
 ## Run it
 
-Python 3.9 or newer. No third-party packages are needed for the planner or
+Python 3.10 or newer. No third-party packages are needed for the planner or
 the tests.
 
 ```bash

@@ -9,7 +9,7 @@ description = "Generate surface-following tool paths from a 3D point cloud"
 readme = "README.md"
 license = "MIT"
 authors = [{ name = "Andrés Gaona" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 
 [project.optional-dependencies]
