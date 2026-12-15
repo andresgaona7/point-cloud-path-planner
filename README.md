@@ -10,6 +10,8 @@ with a 6-axis industrial robot. The prototype used an Intel RealSense depth
 camera, PCL (through `pclpy`) and a PyQt5 interface. This repository keeps the
 algorithm and replaces the camera with a synthetic scan, so it runs anywhere.
 
+Project write-up: **[From Point Clouds to Automatic Robot Paths](https://andresgaona7.github.io/posts/post_01/)**
+
 ## What the code shows
 
 The **slicer** moves a flat sheet through the scan at a fixed spacing. For each
